@@ -1,17 +1,17 @@
 # Project Gallant
 
-A co-op horde shooter for one to four players on Windows. Pilot an armored knight and fight alongside orange Slinks and Trudgers against blue infantry and swarms of Geists. Each battlefield has a map seed that determines its hills, roads and cover.
+A co-op horde shooter for one to four players on Windows. Pilot an armored knight and fight alongside orange Slinks and Trudgers against blue infantry and swarms of Geists. Each battlefield is 192 m on each side. The host can enter a map seed to replay the same hills, roads and cover.
 
-**[Download the Windows playtest](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
+**[Download Playtest 02 for Windows](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
 
 ## Start a match
 
 1. Extract the entire **Gallant-Playtest-Win64.zip** into a fresh folder. Open **Play Battlefield.bat**. Choose **Solo** to play offline. No Unreal Editor installation is required.
 2. For co-op, have everyone download the same build and connect to the same Radmin VPN network.
-3. One player chooses **Host** and a scenario. Share the displayed Radmin IPv4 address privately with the other players. The host counts as one of the four knights.
+3. One player chooses **Host**, a scenario and a force size. Use **Copy IP** to share the Radmin IPv4 address privately with the squad. The host counts as one of the four knights.
 4. The others choose **Join** and enter the host's address. Once the knight count is correct, the host presses **Enter**.
 
-The host uses UDP 7777 on the Radmin adapter. Keep the host running throughout the session. After a win or loss, press **Enter** to replay the map. Relaunch to change scenarios or generate new terrain.
+The host uses UDP 7777 on the Radmin adapter. Keep the host running throughout the session. After a win or loss, press **Enter** to replay the map. Press **B** to switch scenario or force size during play. Use Up and Down for scenario and Left and Right for force size. **Enter** restarts the battle for everyone on the same terrain. **B** cancels. Relaunch for a new map.
 
 ## Choose a scenario
 
@@ -22,6 +22,12 @@ The host uses UDP 7777 on the Radmin adapter. Keep the host running throughout t
 | Objective | Secure relays A and B in order | 4:00 | 8 |
 
 For Objective, stay inside the amber lights for ten seconds at each relay. Enemy infantry inside the circle pause the capture.
+
+Geistholms launch the Geists in All-out War and Objective. Blue rings mark active printers. Disable them to stop new launches. Watch for a dive warning as the swarm banks toward the squad.
+
+## Choose a force size
+
+Start with **Line** for a standard battle. **Legion** brings more infantry and faster drone production. **Overload** is a stress test. In All-out War it can field 105 allies, 225 enemy infantry and five Geistholms, with up to 12,000 Geists over time. Expect frame drops at high counts.
 
 ## Controls
 
@@ -36,6 +42,7 @@ For Objective, stay inside the amber lights for ten seconds at each relay. Enemy
 | E | Deploy a ward |
 | M | Tactical map |
 | H | Controls |
+| B | Host battle settings |
 
 **Orange** units are friendly. **Blue** units are hostile. The white marker shows your position and facing. Green markers show the other knights.
 
