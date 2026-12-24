@@ -2,7 +2,7 @@
 
 A co-op horde shooter for one to four players on Windows. Pilot an armored knight and fight alongside orange Slinks and Trudgers against blue infantry and swarms of Geists. Each battlefield is 192 m on each side. The host can enter a map seed to replay the same hills, roads and cover.
 
-**[Download Playtest 03 for Windows](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
+**[Download Playtest 04 for Windows](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
 
 ## Start a match
 
@@ -36,14 +36,20 @@ Start with **Line** for a standard battle. **Legion** brings more infantry and f
 | WASD and mouse | Move and aim |
 | Shift | Stride |
 | Hold Left Ctrl | Brace in place. During a forward run, brake quickly. Release Ctrl to stand. |
-| Left and right mouse | Primary and shotgun |
-| Space | Shove |
+| Left mouse | Fire your primary |
+| Hold right mouse | Aim over your shoulder |
+| R | Reload. An empty magazine reloads automatically. |
+| G | Throw a grenade. Three per life. |
+| Space | Mantle a ledge |
+| Middle mouse | Shove and clear Clog |
 | Hold Q | Reel in a target |
 | F | Charge |
 | E | Deploy a ward |
 | M | Tactical map |
 | H | Controls |
 | B | Host battle settings |
+
+Your orange backpack gauge shows health. Protect the rear turbine. Face a ledge and release Brace and the winch before pressing Space. Finish reloading or throwing a grenade before climbing.
 
 **Orange** units are friendly. **Blue** units are hostile. The white marker shows your position and facing. Green markers show the other knights.
 
