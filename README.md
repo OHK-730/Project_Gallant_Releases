@@ -23,7 +23,7 @@ Destroy **all three or four Geistholms in 15 minutes**. Your squad shares eight 
 
 - Shoot a blue hinge light to break a dome plate. Hold **G** and look for the green double ring inside the exposed bowl. Release to throw. A grenade exploding inside the bowl destroys the printer.
 - You can also break legs and use the winch to pull the walker over, exposing its focus. Shooting off the grasper stops production, but you still have to destroy the printer.
-- Geists dive in groups of at least 30. Sidestep after they commit or hold **Left Ctrl** to break them on impact. Surviving drones can keep attacking after their printer falls.
+- Geists dive in groups of at least 30. Sidestep after they commit or hold **Left Ctrl** to break them on impact. Wrecks collect on the side they came from. Surviving drones can keep attacking after their printer falls.
 
 Start with **Line**. **Legion** brings a larger first wave. **Overload** is a stress test with up to 105 allies, 225 enemy infantry, four Geistholms and a ceiling of 12,000 Geists as production ramps up. Expect frame drops at high counts.
 
@@ -48,6 +48,6 @@ Start with **Line**. **Legion** brings a larger first wave. **Overload** is a st
 | B | Host battle settings |
 | Esc | Free the mouse and open the menu. Solo pauses. Co-op keeps running. |
 
-Your orange backpack gauge shows health. Protect the rear turbine. Release Brace and the winch and finish any reload or grenade throw before climbing.
+Your orange backpack gauge shows health. You no longer heal between fights. Protect the rear turbine. Release Brace and the winch and finish any reload or grenade throw before climbing.
 
 See **Field Guide.txt** in the ZIP for troubleshooting. When reporting a problem, include the map seed, force size, number of knights and whether you hosted or joined. GitHub's automatic source archives contain only this guide.
