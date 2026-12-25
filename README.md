@@ -2,7 +2,7 @@
 
 A co-op horde shooter for one to four players on Windows. Pilot an armored knight and fight alongside orange Slinks and Trudgers against blue infantry and swarms of Geists. Each battlefield is 192 m on each side. The host can enter a map seed to replay the same hills, roads and cover.
 
-**[Download Playtest 04 for Windows](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
+**[Download Playtest 05 for Windows](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
 
 ## Start a match
 
@@ -23,7 +23,9 @@ The host uses UDP 7777 on the Radmin adapter. Keep the host running throughout t
 
 For Objective, stay inside the amber lights for ten seconds at each relay. Enemy infantry inside the circle pause the capture.
 
-Geistholms launch the Geists in All-out War and Objective. Blue rings mark active printers. Disable them to stop new launches. Watch for a dive warning as the swarm banks toward the squad.
+Geistholms launch the Geists in All-out War and Objective. Blue rings mark active printers. Disable them to stop new launches. Shoot off the grasper to stop scrap collection. Target the blue hinge lights to break a dome plate, then throw a grenade through the gap. A detonation inside the bowl destroys the printer.
+
+Geists attack in groups of at least 30. Sidestep after they commit, or hold Left Ctrl to brace and break drones on impact. Larger flocks throw an unbraced knight farther.
 
 ## Choose a force size
 
@@ -39,9 +41,9 @@ Start with **Line** for a standard battle. **Legion** brings more infantry and f
 | Left mouse | Fire your primary |
 | Hold right mouse | Aim over your shoulder |
 | R | Reload. An empty magazine reloads automatically. |
-| G | Throw a grenade. Three per life. |
+| Hold G, release to throw | Preview a grenade’s flight and bounce. A green double ring marks a predicted explosion inside a printer bowl. Four grenades per life. |
 | Space | Mantle a ledge |
-| Middle mouse | Shove and clear Clog |
+| Middle mouse | Shove nearby enemies |
 | Hold Q | Reel in a target |
 | F | Charge |
 | E | Deploy a ward |
