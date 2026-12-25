@@ -6,12 +6,14 @@ A co-op horde shooter for one to four players on Windows. Pilot an armored knigh
 
 ## Start a match
 
-1. Extract the entire **Gallant-Playtest-Win64.zip** into a fresh folder. Open **Play Battlefield.bat**. Pick **Vesper** for rapid fire or **Bastion** for explosive shots. Choose **Solo** to play offline. No Unreal Editor installation is required.
-2. For co-op, have everyone download the same build and connect to the same Radmin VPN network.
-3. One player chooses **Host**, a scenario and a force size. Use **Copy IP** to share the Radmin IPv4 address privately with the squad. The host counts as one of the four knights.
-4. The others choose **Join** and enter the host's address. Once the knight count is correct, the host presses **Enter**.
+1. Extract **Gallant-Playtest-Win64.zip** into a fresh folder on each PC. Open **Play Direct.bat**. The launcher is included. No extra download or VPN is needed to join.
+2. One player selects **Host**, picks a scenario and force size, then uses **Copy IP** to share their public IPv4 privately with the squad. Click **Host battlefield** and wait for the game to load.
+3. Friends stay on **Join**, paste that address without a port and click **Join squad**. Everyone can pick **Vesper** for rapid fire or **Bastion** for explosive shots.
+4. Check the knight count. The host counts as one of the four players and presses **Enter** to begin.
 
-The host uses UDP 7777 on the Radmin adapter. Keep the host running throughout the session. After a win or loss, press **Enter** to replay the map. Press **B** to switch scenario or force size during play. Use Up and Down for scenario and Left and Right for force size. **Enter** restarts the battle for everyone on the same terrain. **B** cancels. Relaunch for a new map.
+Direct hosting temporarily opens UDP 7777 to the internet while the game runs. The host needs a public IPv4 address, a router with NAT-PMP and Windows Firewall access for Gallant on UDP 7777. If hosting is unavailable, try another host or use **Play Battlefield.bat** on the same Radmin VPN network and share the host's Radmin address. For offline play, choose **Solo** in either launcher.
+
+Keep the host running throughout the session. After a win or loss, press **Enter** to replay the map. Press **B** to switch scenario or force size during play. Use Up and Down for scenario and Left and Right for force size. **Enter** restarts the battle for everyone on the same terrain. **B** cancels. Relaunch for a new map.
 
 ## Choose a scenario
 
