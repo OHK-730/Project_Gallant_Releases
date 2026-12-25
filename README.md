@@ -10,12 +10,18 @@ The battlefield includes lightning and rapid flashes during combat.
 
 1. Have everyone extract the **entire ZIP** into a fresh folder and open **Play Direct.bat**. Choose **Solo** to play offline.
 2. For co-op, one player picks **Host** and a force size. Leave the map seed blank for a new battlefield or enter a seed to revisit one. Use **Copy LAN IP** for players on the same router and **Copy public IP** for everyone else. Share the address privately and click **Host battlefield**.
-3. Once the host is in the game, friends choose **Join**, paste the address without a port and click **Join squad**. Each player can choose the rapid-fire Vesper or the explosive Bastion in the launcher.
+3. Once the host is in the game, friends choose **Join**, paste the address without a port and click **Join squad**. Direct and Radmin remember separate host addresses on this PC. Each player can choose the rapid-fire Vesper or the explosive Bastion in the launcher.
 4. Check the **KNIGHTS** count. The host counts toward the four-player limit and presses **Enter** to begin.
 
 Direct hosting temporarily opens UDP 7777 on the router. It requires a public IPv4 address, a router with NAT-PMP and a Windows Firewall rule allowing Gallant on UDP 7777. Players joining need no router setup. If hosting is unavailable, try a different host or use **Play Battlefield.bat** on all PCs with the same Radmin VPN network and share the host's Radmin address.
 
 Keep the host running throughout the session. After victory or defeat, the host can press **Enter** to replay the map. To change force size mid-match, press **B**, use Left or Right, then press **Enter** to restart for everyone on the same terrain. **B** cancels. Relaunch for a new map.
+
+## Report a slowdown
+
+Check FPS and frame time under the objective. Press **Esc** after a slowdown and select **Save performance report and show in folder**. Send the highlighted CSV privately to the host and mention what was happening. **F6** saves a report to `Gallant/Saved/Performance` without leaving the action.
+
+Each report covers up to about 90 seconds of play. It includes CPU and GPU models, frame timings, resolution, ping, map seed and battle counts. It excludes names and IP addresses. Nothing uploads automatically.
 
 ## Exsomanate Geistholms
 
