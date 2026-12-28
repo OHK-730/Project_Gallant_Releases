@@ -1,18 +1,18 @@
 # Project Gallant
 
-**[Download Playtest 07 for Windows x64](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
+**[Download Playtest 08 for Windows x64](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
 
 Lead one to four Knights across a war-torn front. Fight alongside the Armsmen, board moving factories and bring down the printers feeding the enemy line. Combat includes lightning and rapid flashes.
 
 ## Start a match
 
-1. Everyone should extract the **entire Playtest 07 ZIP into a fresh folder**. Open **Play Direct.bat**, choose the automatic **Messer-K1** or explosive **Anchor-K7**, then pick Solo, Host or Join. **Play Campaign.bat** is an offline shortcut.
-2. The host chooses a force size and clicks **Host campaign**. Start with **Line**. Overload is a stress test and can cause frame drops.
-3. Share the host's address privately. Use **Copy LAN IP** for friends on the same router and **Copy public IP** for remote players. Once the host is in game, guests enter the address without a port and click **Join squad**. Direct and Radmin remember separate join addresses.
-4. On the campaign map the host selects an available site with the arrow keys or mouse. **F** cycles the force size, **W** switches the host's weapon and **Enter** deploys everyone together. Guests can also join a battle in progress.
-5. The host can recall the squad with **Backspace** or press **Enter** after victory or defeat to return to the map. Progress saves locally on the host's PC. **G** on the board shows a simulated global map.
+1. Everyone needs **Playtest 08 for Windows x64**. Extract the whole ZIP into a fresh folder and open **Play Battlefield.bat**. Pick the Messer-K1 or Anchor-K7. Choose Solo for offline play or use the default Epic Online Services option for co-op.
+2. Choose **Host** and a force size, then **Host campaign**. Start with **Line**. Overload is a stress test and may cause frame drops.
+3. On the campaign map press **C** to copy your eight-character squad code. Share it privately with up to three friends. During combat you can find it in **Esc**.
+4. Guests choose **Join**, enter the code with or without its hyphen, then click **Join squad**. Each player needs a separate PC. Epic signs in by device and relays traffic automatically. Guests can join mid-mission while the host is playing.
+5. On the campaign map the host selects a site with the arrow keys or mouse. **F** cycles force size, **W** switches the host's weapon and **Enter** deploys everyone. **Backspace** recalls the squad. After a battle press **Enter** to return to the map. Progress saves locally on the host's PC. **G** shows a simulated global map.
 
-Direct hosting requests a temporary UDP 7777 mapping. It needs a public IPv4 address, NAT-PMP support on the router and a Windows Firewall rule allowing the game on UDP 7777. Joining requires no router setup. If direct hosting is unavailable, try another host or have everyone open **Play Battlefield.bat** on the same Radmin VPN network and use the host's Radmin address.
+The lobby closes when the host exits. To reconnect, use the code from the active host. If Epic is unavailable, everyone can select **Use Radmin** on the same Radmin VPN network and join with the host's Radmin address. The old Play Direct shortcut is retired.
 
 ## Destroy enemy printers
 
