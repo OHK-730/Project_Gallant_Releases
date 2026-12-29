@@ -1,16 +1,16 @@
 # Project Gallant
 
-**[Download Playtest 09 for Windows x64](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
+**[Download Playtest 09.1 for Windows x64](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip)** · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
 
 Lead one to four Knights across a war-torn front. Fight alongside the Armsmen, board moving factories and bring down the printers feeding the enemy line. Combat includes lightning and rapid flashes.
 
 ## Start a match
 
-1. Everyone needs **Playtest 09 for Windows x64**. Extract the whole ZIP into a fresh folder and open **Play Battlefield.bat**. Pick the Messer-K1 or Anchor-K7. Choose Solo for offline play or use the default Epic Online Services option for co-op.
+1. Everyone needs **Playtest 09.1 for Windows x64**, including anyone who installed 09. Extract the whole ZIP into a fresh folder and open **Play Battlefield.bat**. Pick the Messer-K1 or Anchor-K7. Choose Solo for offline play or use the default Epic Online Services option for co-op.
 2. Choose **Host** and a force size, then **Host campaign**. Start with **Line**. Overload is a stress test and may cause frame drops.
 3. On the campaign map press **C** to copy your eight-character squad code. Share it privately with up to three friends. During combat you can find it in **Esc**.
 4. Guests choose **Join**, enter the code with or without its hyphen, then click **Join squad**. Each player needs a separate PC. Epic signs in by device and relays traffic automatically. Guests can join mid-mission while the host is playing.
-5. On the campaign map the host selects a site with the arrow keys or mouse. **F** cycles force size, **W** switches the host's weapon and **Enter** deploys everyone. **Backspace** recalls the squad. After a battle press **Enter** to return to the map. Progress saves locally on the host's PC. **G** shows a simulated global map.
+5. Guests can follow the selected site on the deployment map. The host selects a site with the arrow keys or mouse. **F** cycles force size, **W** switches the host's weapon and **Enter** deploys everyone. **Backspace** recalls the squad. After a battle press **Enter** to return to the map. Progress saves locally on the host's PC. **G** shows a simulated global map.
 
 The lobby closes when the host exits. To reconnect, use the code from the active host. If Epic is unavailable, everyone can select **Use Radmin** on the same Radmin VPN network and join with the host's Radmin address. The old Play Direct shortcut is retired.
 
