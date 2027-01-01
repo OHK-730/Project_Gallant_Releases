@@ -1,12 +1,12 @@
 # Draconicide
 
-**[Download the Windows launcher](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Draconicide-Launcher.exe)** · [Playtest 11 ZIP](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip) · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
+**[Download the Windows launcher](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Draconicide-Launcher.exe)** · [Playtest 11.1 ZIP](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest/download/Gallant-Playtest-Win64.zip) · [Release notes](https://github.com/OHK-730/Project_Gallant_Releases/releases/latest)
 
 Lead one to four Knights across a war-torn front. Fight alongside the Armsmen, board moving factories and bring down the printers feeding the enemy line. Combat includes lightning and rapid flashes.
 
-## Install Playtest 11
+## Install Playtest 11.1
 
-Everyone in the squad needs Playtest 11 for Windows x64. **Coming from an earlier playtest? Download the new launcher too.** It adds all six battle sizes.
+Everyone in the squad needs Playtest 11.1 for Windows x64. **Coming from Playtest 10 or earlier? Download the new launcher too.** It adds all six battle sizes.
 
 - **Launcher** — Save Draconicide-Launcher.exe in a writable folder, open it and choose **Install playtest**. The launcher checks for updates on startup. Managed installs share campaign saves.
 - **Manual** — Extract the whole ZIP into a fresh folder and open **Play Battlefield.bat**. For the practice map, open **Play Test Range.bat**.
@@ -32,7 +32,7 @@ Break the siege, move loads beyond the amber outline with **E**, then use **Q** 
 On a fresh front, scout ahead of the patrols. **Middle mouse** shares a mark. Mark a printer, jammer or objective site to keep it on the squad map. Press **M** to see it. Your marker is white, squadmates are green and allied Armsmen are orange.
 
 - **Jammer** — Hook the exposed mast and pull from the same side as your teammates. Opposing pulls cancel out.
-- **Geistholm** — Shoot a blue hinge light to open the dome. Hold **G**, aim for the green double ring inside the bowl and release. A grenade detonating inside destroys the printer and brings down its airborne Geists. You can also break legs and use the winch to topple it.
+- **Geistholm** — Watch the feet. The Anvil now absorbs more of each step through its legs and can recover from a sideways hit. Shoot a blue hinge light to open the dome. Hold **G**, aim for the green double ring inside the bowl and release. A grenade detonating inside destroys the printer and brings down its airborne Geists. You can also break legs and use the winch to topple it.
 - **Slinkholm** — Shoot both latches on one side. Tap **Q** to hook that plate, face the hook and hold **Left Ctrl** to pull it free. Shoot the exposed focus. If the train flees, stay braced to ski behind it. You can ride a locked plate too. Or board via the ramp and destroy both wall generators. At the press, use **X** to plant a charge and **X** again inside that bay to detonate. The train counts **once**, when all three cars are destroyed, even if they split up. To practice, open **Play Test Range.bat** and press **Tab**. Choose **Slinkholm** and then **Spawn / visit**.
 - **Geist swarms** — Face an incoming dive and hold **Left Ctrl** to brace. Blocking a dive interrupts a pull. Release Ctrl and brace toward the hook again to resume. A flank hit can still sweep you away. The optional team bonus calls for 1,500 Geists per Knight.
 
